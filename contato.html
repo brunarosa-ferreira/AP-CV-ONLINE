@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="main.js" defer></script>
+ 
+    <!-- FONTES GOOGLE -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Titan+One&display=swap" rel="stylesheet">
+    <!--FONTES GOOGLE-->
+</head>
+
+<body>
+    <div class="header">
+
+        <nav class="cabecalho">
+            <img src="img/logo.png" class="logo">
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre Mim</a></li>
+                <li><a href="jornada.html">Jornada Educacional</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="contato.html" class="ativo">Contato</a></li>
+            </ul>
+        </nav>
+
+    </div><!--fim header-->
+    
+    <main>
+
+        <section class="principal">
+            <div class="conteudo-cx">
+                <h1>Entre em Contato!</h1>
+                <form id="contato-form">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" required>
+
+                <label for="msg">Mensagem:</label>
+                <textarea id="msg" required></textarea>
+
+                <button type="submit">Enviar</button>
+                </form>
+                <p id="status"></p>
+            </div>
+        </section>
+
+        </div>
+
+    </main><!--fim do main-->
+
+    <div class="footer">
+        <p>&copy; 2025 - Todos os direitos reservados. Desenvolvido por: Bruna Rosa Ferreira</p>
+    </div><!--fim do footer-->
+</body>
+</html>
